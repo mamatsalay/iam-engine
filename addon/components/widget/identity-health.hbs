@@ -20,11 +20,11 @@
     <div class="iam-row-list mt-3">
         <div class="iam-row">
             <span>{{t "iam-ui.mfa-coverage"}}</span>
-            <strong>{{if data.mfa.available (concat data.mfa.value "%") "Unavailable"}}</strong>
+            <strong>{{if data.mfa.available (concat data.mfa.value "%") (t "iam-ui.unavailable")}}</strong>
         </div>
         <div class="iam-row">
             <span>{{t "iam-ui.organization-2fa"}}</span>
-            <strong>{{if data.mfa.company_enforced "Enforced" (if data.mfa.company_enabled "Enabled" "Off")}}</strong>
+            <strong>{{if data.mfa.company_enforced (t "iam-ui.enforced") (if data.mfa.company_enabled (t "iam-ui.enabled") (t "iam-ui.off"))}}</strong>
         </div>
         <div class="iam-row">
             <span>{{t "iam-ui.dormant-threshold"}}</span>

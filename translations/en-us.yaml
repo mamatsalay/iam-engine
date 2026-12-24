@@ -306,3 +306,7 @@ iam-ui:
     users-by-type-created-over-time: Users by Type Created Over Time
     new-identities-grouped-by-user-type: New identities grouped by user type
     search-iam: Search IAM...
+    unavailable: Unavailable
+    enforced: Enforced
+    enabled: Enabled
+    'off': 'Off'

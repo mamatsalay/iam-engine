@@ -301,3 +301,7 @@ iam-ui:
     users-by-type-created-over-time: Новые пользователи по типам
     new-identities-grouped-by-user-type: Новые учётные записи по типу пользователя
     search-iam: Поиск в разделе доступа...
+    unavailable: Недоступен
+    enforced: Обязательно
+    enabled: Включено
+    'off': Выкл.
