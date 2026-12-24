@@ -2,6 +2,7 @@ import ResourceActionService from '@fleetbase/ember-core/services/resource-actio
 import { mergeHeaderButtons } from '@fleetbase/ember-ui/utils/resource-view';
 import { action } from '@ember/object';
 import { inject as service } from '@ember/service';
+import translate from '@fleetbase/ember-ui/utils/translate';
 
 /**
  * Policy actions shared by the IAM pages and other engines (for example Fleetbase AI), so the
@@ -138,7 +139,7 @@ export default class PolicyActionsService extends ResourceActionService {
         }
 
         this.modalsManager.confirm({
-            title: `Delete (${policy.name || 'Untitled'}) policy`,
+            title: translate('iam-js.delete-untitled-policy', 'Delete ({Untitled}) policy', { Untitled: policy.name || 'Untitled' }),
             body: this.intl.t('iam.policies.index.data-assosciated-this-policy-deleted'),
             confirm: async (modal) => {
                 modal.startLoading();

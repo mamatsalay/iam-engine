@@ -305,3 +305,50 @@ iam-ui:
     enforced: Обязательно
     enabled: Включено
     'off': Выкл.
+
+iam-js:
+    widget-active-users: 'Активные пользователи'
+    widget-pending-invites: 'Ожидают приглашения'
+    widget-inactive-users: 'Неактивные пользователи'
+    widget-dormant-users: 'Давно не входили'
+    widget-mfa-coverage: 'Охват 2FA'
+    widget-users-by-type-created-over-time: 'Новые пользователи по типам'
+    widget-access-risk: 'Риски доступа'
+    widget-policy-surface: 'Обзор политик'
+    widget-recent-iam-activity: 'Последние изменения доступа'
+    widget-iam-quick-actions: 'Быстрые действия с доступом'
+    widget-iam-metrics-legacy: 'Показатели доступа (старый)'
+    reset-user-credentials: Сбросить данные для входа
+    reset-credentials: Сбросить
+    user-password-reset: Пароль пользователя сброшен.
+    unable-to-load-widget: Не удалось загрузить виджет
+    coverage-unavailable: Данных об охвате нет
+    unable-to-load-kpi: Не удалось загрузить показатель
+    unable-to-open-the-selected-iam-resource: Не удалось открыть выбранный элемент.
+    active-users-who-can-currently-access-the: Активные пользователи с доступом к организации.
+    users-invited-or-awaiting-verification: 'Пользователи, которые приглашены или ещё не подтвердились.'
+    users-whose-organization-access-is-inactive: Пользователи без доступа к организации.
+    users-with-no-recent-login-activity: 'Пользователи, которые давно не входили.'
+    share-of-users-with-two-factor-authentication: Доля пользователей с двухфакторной аутентификацией.
+    organization-managed-iam-roles: 'Роли, созданные организацией.'
+    organization-managed-access-policies: 'Политики доступа, созданные организацией.'
+    new-identities-created-by-user-type-over: Новые пользователи по типам за выбранный период.
+    privileged-roles-wildcard-policies-and-direct-pr: 'Роли с широкими правами, общие политики и прямые выдачи прав.'
+    policies-grouped-by-service-and-ownership: Политики по сервисам и владельцам.
+    recent-user-group-role-and-policy-changes: 'Последние изменения пользователей, групп, ролей и политик.'
+    shortcuts-for-common-iam-management-tasks: Быстрый переход к частым действиям с доступом.
+    legacy-grouped-iam-usage-metrics: Старый общий виджет доступа.
+    iam-metrics: Метрики IAM
+    identity-and-access-management-users-roles-polic: 'Доступ: пользователи, роли, политики и права.'
+    users: Пользователи
+    manage-console-user-accounts-and-their-access: Аккаунты пользователей консоли и уровни доступа.
+    groups: Группы
+    organise-users-into-groups-for-bulk-permission: 'Объединяйте пользователей в группы, чтобы выдавать права сразу всем.'
+    roles: Роли
+    define-named-roles-that-bundle-sets-of: Создавайте роли с наборами прав.
+    policies: Политики
+    create-fine-grained-access-control-policies-for: Создавайте точные правила доступа к данным.
+    delete-untitled-policy: 'Удалить политику ({Untitled})'
+    role-name-is-required: Введите название роли.
+    creating-a-role-with-name-administrator-or: 'Роль нельзя назвать «Administrator» или начать её название с «Admin»: эти названия заняты системой.'
+    delete-untitled-role: 'Удалить роль ({Untitled})'

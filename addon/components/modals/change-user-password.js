@@ -1,6 +1,7 @@
 import Component from '@glimmer/component';
 import { tracked } from '@glimmer/tracking';
 import { inject as service } from '@ember/service';
+import translate from '@fleetbase/ember-ui/utils/translate';
 
 export default class ModalsChangeUserPasswordComponent extends Component {
     @service fetch;
@@ -19,8 +20,8 @@ export default class ModalsChangeUserPasswordComponent extends Component {
     }
 
     setupOptions() {
-        this.options.title = 'Reset User Credentials';
-        this.options.acceptButtonText = 'Reset Credentials';
+        this.options.title = translate('iam-js.reset-user-credentials', 'Reset User Credentials');
+        this.options.acceptButtonText = translate('iam-js.reset-credentials', 'Reset Credentials');
         this.options.declineButtonHidden = true;
         this.options.confirm = async (modal) => {
             modal.startLoading();
@@ -33,7 +34,7 @@ export default class ModalsChangeUserPasswordComponent extends Component {
                     send_credentials: this.sendCredentials,
                 });
 
-                this.notifications.success('User password reset.');
+                this.notifications.success(translate('iam-js.user-password-reset', 'User password reset.'));
 
                 if (typeof this.options.onPasswordResetComplete === 'function') {
                     this.options.onPasswordResetComplete();

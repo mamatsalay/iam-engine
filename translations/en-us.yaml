@@ -310,3 +310,50 @@ iam-ui:
     enforced: Enforced
     enabled: Enabled
     'off': 'Off'
+
+iam-js:
+    widget-active-users: 'Active Users'
+    widget-pending-invites: 'Pending Invites'
+    widget-inactive-users: 'Inactive Users'
+    widget-dormant-users: 'Dormant Users'
+    widget-mfa-coverage: 'MFA Coverage'
+    widget-users-by-type-created-over-time: 'Users by Type Created Over Time'
+    widget-access-risk: 'Access Risk'
+    widget-policy-surface: 'Policy Surface'
+    widget-recent-iam-activity: 'Recent IAM Activity'
+    widget-iam-quick-actions: 'IAM Quick Actions'
+    widget-iam-metrics-legacy: 'IAM Metrics (Legacy)'
+    reset-user-credentials: Reset User Credentials
+    reset-credentials: Reset Credentials
+    user-password-reset: User password reset.
+    unable-to-load-widget: Unable to load widget
+    coverage-unavailable: Coverage unavailable
+    unable-to-load-kpi: Unable to load KPI
+    unable-to-open-the-selected-iam-resource: Unable to open the selected IAM resource.
+    active-users-who-can-currently-access-the: Active users who can currently access the organization.
+    users-invited-or-awaiting-verification: Users invited or awaiting verification.
+    users-whose-organization-access-is-inactive: Users whose organization access is inactive.
+    users-with-no-recent-login-activity: Users with no recent login activity.
+    share-of-users-with-two-factor-authentication: Share of users with two-factor authentication enabled when available.
+    organization-managed-iam-roles: Organization-managed IAM roles.
+    organization-managed-access-policies: Organization-managed access policies.
+    new-identities-created-by-user-type-over: New identities created by user type over the selected period.
+    privileged-roles-wildcard-policies-and-direct-pr: 'Privileged roles, wildcard policies, and direct privileged grants.'
+    policies-grouped-by-service-and-ownership: Policies grouped by service and ownership.
+    recent-user-group-role-and-policy-changes: 'Recent user, group, role, and policy changes.'
+    shortcuts-for-common-iam-management-tasks: Shortcuts for common IAM management tasks.
+    legacy-grouped-iam-usage-metrics: Legacy grouped IAM usage metrics.
+    iam-metrics: IAM Metrics
+    identity-and-access-management-users-roles-polic: 'Identity and access management: users, roles, policies, and permissions.'
+    users: Users
+    manage-console-user-accounts-and-their-access: Manage console user accounts and their access levels.
+    groups: Groups
+    organise-users-into-groups-for-bulk-permission: Organise users into groups for bulk permission management.
+    roles: Roles
+    define-named-roles-that-bundle-sets-of: Define named roles that bundle sets of permissions.
+    policies: Policies
+    create-fine-grained-access-control-policies-for: Create fine-grained access control policies for resources.
+    delete-untitled-policy: 'Delete ({Untitled}) policy'
+    role-name-is-required: Role name is required.
+    creating-a-role-with-name-administrator-or: 'Creating a role with name "Administrator" or a role name that starts with "Admin" is prohibited, as the name is system reserved.'
+    delete-untitled-role: 'Delete ({Untitled}) role'

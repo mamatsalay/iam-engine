@@ -4,6 +4,7 @@ import { tracked } from '@glimmer/tracking';
 import { action } from '@ember/object';
 import { isBlank } from '@ember/utils';
 import { timeout, task } from 'ember-concurrency';
+import translate from '@fleetbase/ember-ui/utils/translate';
 
 export default class PoliciesIndexController extends Controller {
     @service policyActions;
@@ -291,7 +292,7 @@ export default class PoliciesIndexController extends Controller {
                 onFinish: this.clearDeepLinkedResource,
             });
         } catch (_) {
-            this.notifications.warning('Unable to open the selected IAM resource.');
+            this.notifications.warning(translate('iam-js.unable-to-open-the-selected-iam-resource', 'Unable to open the selected IAM resource.'));
             this.clearDeepLinkedResource();
         }
     }

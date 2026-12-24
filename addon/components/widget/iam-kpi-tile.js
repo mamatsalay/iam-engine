@@ -2,6 +2,7 @@ import Component from '@glimmer/component';
 import { tracked } from '@glimmer/tracking';
 import { inject as service } from '@ember/service';
 import { task } from 'ember-concurrency';
+import translate from '@fleetbase/ember-ui/utils/translate';
 
 export default class WidgetIamKpiTileComponent extends Component {
     @service fetch;
@@ -32,7 +33,7 @@ export default class WidgetIamKpiTileComponent extends Component {
 
     get footnote() {
         if (this.metric.format === 'unavailable' || this.metric.available === false) {
-            return this.args.unavailableText ?? 'Coverage unavailable';
+            return this.args.unavailableText ?? translate('iam-js.coverage-unavailable', 'Coverage unavailable');
         }
 
         return this.args.footnote ?? this.metric.format ?? 'Current';
@@ -47,7 +48,7 @@ export default class WidgetIamKpiTileComponent extends Component {
             this.data = yield this.fetch.get('metrics/iam/kpis');
             this.error = null;
         } catch (error) {
-            this.error = error?.message ?? 'Unable to load KPI';
+            this.error = error?.message ?? translate('iam-js.unable-to-load-kpi', 'Unable to load KPI');
         }
     }
 }

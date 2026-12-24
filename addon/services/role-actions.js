@@ -2,6 +2,7 @@ import ResourceActionService from '@fleetbase/ember-core/services/resource-actio
 import { mergeHeaderButtons } from '@fleetbase/ember-ui/utils/resource-view';
 import { action } from '@ember/object';
 import { inject as service } from '@ember/service';
+import translate from '@fleetbase/ember-ui/utils/translate';
 
 /**
  * Role actions shared by the IAM pages and other engines (for example Fleetbase AI), so the
@@ -48,13 +49,18 @@ export default class RoleActionsService extends ResourceActionService {
 
                 if (!role.name || typeof role.name !== 'string') {
                     modal.stopLoading();
-                    return this.notifications.warning('Role name is required.');
+                    return this.notifications.warning(translate('iam-js.role-name-is-required', 'Role name is required.'));
                 }
 
                 const roleName = role.name.toLowerCase();
                 if (roleName === 'administrator' || roleName.startsWith('admin')) {
                     modal.stopLoading();
-                    return this.notifications.error('Creating a role with name "Administrator" or a role name that starts with "Admin" is prohibited, as the name is system reserved.');
+                    return this.notifications.error(
+                        translate(
+                            'iam-js.creating-a-role-with-name-administrator-or',
+                            'Creating a role with name "Administrator" or a role name that starts with "Admin" is prohibited, as the name is system reserved.'
+                        )
+                    );
                 }
 
                 if (this.abilities.cannot(formPermission)) {
@@ -107,13 +113,18 @@ export default class RoleActionsService extends ResourceActionService {
 
                 if (!role.name || typeof role.name !== 'string') {
                     modal.stopLoading();
-                    return this.notifications.warning('Role name is required.');
+                    return this.notifications.warning(translate('iam-js.role-name-is-required', 'Role name is required.'));
                 }
 
                 const roleName = role.name.toLowerCase();
                 if (roleName === 'administrator' || roleName.startsWith('admin')) {
                     modal.stopLoading();
-                    return this.notifications.error('Creating a role with name "Administrator" or a role name that starts with "Admin" is prohibited, as the name is system reserved.');
+                    return this.notifications.error(
+                        translate(
+                            'iam-js.creating-a-role-with-name-administrator-or',
+                            'Creating a role with name "Administrator" or a role name that starts with "Admin" is prohibited, as the name is system reserved.'
+                        )
+                    );
                 }
 
                 if (this.abilities.cannot(formPermission)) {
@@ -146,7 +157,7 @@ export default class RoleActionsService extends ResourceActionService {
         }
 
         this.modalsManager.confirm({
-            title: `Delete (${role.name || 'Untitled'}) role`,
+            title: translate('iam-js.delete-untitled-role', 'Delete ({Untitled}) role', { Untitled: role.name || 'Untitled' }),
             body: this.intl.t('iam.roles.index.data-assosciated-this-role-deleted'),
             confirm: async (modal) => {
                 modal.startLoading();
