@@ -235,3 +235,69 @@ iam:
     access-management: Управление доступом
   home:
     identity-access-management: Управление идентификацией и доступом
+
+iam-ui:
+    you-are-about-to-reset-the-password: Вы сбрасываете пароль пользователя
+    please-enter-the-new-password-and-confirm: 'Введите новый пароль и подтвердите его ниже. Если поставить галочку, новые данные для входа уйдут пользователю по почте.'
+    new-password: Новый пароль
+    confirm-new-password: Подтвердите новый пароль
+    send-password-credentials-to-user: Отправить пользователю данные для входа
+    toggle-selected: Переключить выбранные
+    access-coverage: Охват доступа
+    assignment-coverage-by-user: Назначения по пользователям
+    users-with-access-assignments: Пользователей с назначенным доступом
+    with-roles: С ролями
+    with-groups: С группами
+    with-policies: С политиками
+    direct-permissions: Прямые права
+    no-assignments: Без назначений
+    access-risk: Риски доступа
+    privileged-exposure-requiring-review: 'Расширенные права, которые нужно проверить'
+    admin-roles: Роли администратора
+    wildcard-policies: Политики без ограничений
+    direct-grants: Прямые права
+    no-privileged-access-risks-detected: Рисков расширенного доступа не найдено
+    group-coverage: Охват групп
+    membership-distribution: Распределение участников
+    groups: Группы
+    memberships: Участия
+    empty: Пусто
+    identity-health: Состояние учётных записей
+    access-posture-snapshot: Доступ с одного взгляда
+    active: Активен
+    pending: Ожидает
+    unverified: Не подтверждено
+    dormant: Неактивные давно
+    mfa-coverage: Охват MFA
+    organization-2fa: 2FA в организации
+    dormant-threshold: Порог неактивности
+    active-users: Активные пользователи
+    dormant-users: Давно неактивные пользователи
+    inactive-users: Неактивные пользователи
+    mfa-coverage-2: Охват MFA
+    pending-invites: Ожидающие приглашения
+    policies: Политики
+    roles: Роли
+    verified-users: Подтверждённые пользователи
+    policy-surface: Политики
+    policies-by-service: Политики по сервисам
+    total: Итого
+    org-managed: Созданы организацией
+    no-policies-available: Политик нет
+    privileged-access: Расширенный доступ
+    high-access-exposure: Кому доступно слишком много
+    no-privileged-roles-detected: Ролей с расширенным доступом не найдено
+    iam-quick-actions: Быстрые действия
+    jump-into-common-access-workflows: Частые действия с доступом
+    invite-user: Пригласить пользователя
+    create-group: Создать группу
+    create-role: Создать роль
+    create-policy: Создать политику
+    recent-iam-activity: Последние действия с доступом
+    latest-identity-and-access-changes: Последние изменения пользователей и доступа
+    no-recent-iam-activity: Последних действий с доступом нет
+    user-lifecycle-trend: Динамика пользователей
+    created-pending-and-inactive-users: 'Созданные, ожидающие и неактивные пользователи'
+    users-by-type-created-over-time: Новые пользователи по типам
+    new-identities-grouped-by-user-type: Новые учётные записи по типу пользователя
+    search-iam: Поиск в разделе доступа...

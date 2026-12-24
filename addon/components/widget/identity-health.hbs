@@ -1,33 +1,33 @@
-<Widget::IamDashboardWidget @endpoint="identity-health" @title="Identity Health" @subtitle="Access posture snapshot" @icon="heart-pulse" as |data|>
+<Widget::IamDashboardWidget @endpoint="identity-health" @title={{t "iam-ui.identity-health"}} @subtitle={{t "iam-ui.access-posture-snapshot"}} @icon="heart-pulse" as |data|>
     <div class="iam-stat-grid">
         <div class="iam-stat-card">
             <span>{{data.status.active}}</span>
-            <small>Active</small>
+            <small>{{t "iam-ui.active"}}</small>
         </div>
         <div class="iam-stat-card">
             <span>{{data.status.pending}}</span>
-            <small>Pending</small>
+            <small>{{t "iam-ui.pending"}}</small>
         </div>
         <div class="iam-stat-card">
             <span>{{data.verification.unverified}}</span>
-            <small>Unverified</small>
+            <small>{{t "iam-ui.unverified"}}</small>
         </div>
         <div class="iam-stat-card">
             <span>{{data.dormant.count}}</span>
-            <small>Dormant</small>
+            <small>{{t "iam-ui.dormant"}}</small>
         </div>
     </div>
     <div class="iam-row-list mt-3">
         <div class="iam-row">
-            <span>MFA coverage</span>
+            <span>{{t "iam-ui.mfa-coverage"}}</span>
             <strong>{{if data.mfa.available (concat data.mfa.value "%") "Unavailable"}}</strong>
         </div>
         <div class="iam-row">
-            <span>Organization 2FA</span>
+            <span>{{t "iam-ui.organization-2fa"}}</span>
             <strong>{{if data.mfa.company_enforced "Enforced" (if data.mfa.company_enabled "Enabled" "Off")}}</strong>
         </div>
         <div class="iam-row">
-            <span>Dormant threshold</span>
+            <span>{{t "iam-ui.dormant-threshold"}}</span>
             <strong>{{data.dormant.threshold_days}} days</strong>
         </div>
     </div>

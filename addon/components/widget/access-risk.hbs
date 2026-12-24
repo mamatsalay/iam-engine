@@ -1,8 +1,8 @@
-<Widget::IamDashboardWidget @endpoint="privileged-access" @title="Access Risk" @subtitle="Privileged exposure requiring review" @icon="user-lock" as |data|>
+<Widget::IamDashboardWidget @endpoint="privileged-access" @title={{t "iam-ui.access-risk"}} @subtitle={{t "iam-ui.privileged-exposure-requiring-review"}} @icon="user-lock" as |data|>
     <div class="iam-stat-grid iam-stat-grid-3 iam-risk-summary">
-        <div class="iam-stat-card"><span>{{data.privileged_roles_count}}</span><small>Admin roles</small></div>
-        <div class="iam-stat-card"><span>{{data.wildcard_policies_count}}</span><small>Wildcard policies</small></div>
-        <div class="iam-stat-card"><span>{{data.direct_privileged_grants}}</span><small>Direct grants</small></div>
+        <div class="iam-stat-card"><span>{{data.privileged_roles_count}}</span><small>{{t "iam-ui.admin-roles"}}</small></div>
+        <div class="iam-stat-card"><span>{{data.wildcard_policies_count}}</span><small>{{t "iam-ui.wildcard-policies"}}</small></div>
+        <div class="iam-stat-card"><span>{{data.direct_privileged_grants}}</span><small>{{t "iam-ui.direct-grants"}}</small></div>
     </div>
     <div class="iam-scroll-list mt-3">
         {{#each data.roles as |role|}}
@@ -14,7 +14,7 @@
                 <strong>{{role.permissions_count}}</strong>
             </div>
         {{else}}
-            <div class="iam-widget-empty">No privileged access risks detected</div>
+            <div class="iam-widget-empty">{{t "iam-ui.no-privileged-access-risks-detected"}}</div>
         {{/each}}
     </div>
 </Widget::IamDashboardWidget>

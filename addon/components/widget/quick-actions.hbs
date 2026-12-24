@@ -1,17 +1,17 @@
 <div class="iam-dashboard-widget flex h-full min-h-0 flex-col overflow-hidden rounded-md border shadow-sm" ...attributes>
     <div class="iam-widget-header">
         <div class="min-w-0">
-            <div class="iam-widget-title">IAM Quick Actions</div>
-            <div class="iam-widget-subtitle">Jump into common access workflows</div>
+            <div class="iam-widget-title">{{t "iam-ui.iam-quick-actions"}}</div>
+            <div class="iam-widget-subtitle">{{t "iam-ui.jump-into-common-access-workflows"}}</div>
         </div>
         <div class="iam-widget-icon"><FaIcon @icon="bolt" /></div>
     </div>
     <div class="iam-widget-body iam-report-body">
         <div class="iam-action-grid">
-            <LinkTo @route="users" class="iam-action-link"><FaIcon @icon="user-plus" /><span>Invite user</span></LinkTo>
-            <LinkTo @route="groups" class="iam-action-link"><FaIcon @icon="people-group" /><span>Create group</span></LinkTo>
-            <LinkTo @route="roles" class="iam-action-link"><FaIcon @icon="user-tag" /><span>Create role</span></LinkTo>
-            <LinkTo @route="policies" class="iam-action-link"><FaIcon @icon="file-shield" /><span>Create policy</span></LinkTo>
+            <LinkTo @route="users" class="iam-action-link"><FaIcon @icon="user-plus" /><span>{{t "iam-ui.invite-user"}}</span></LinkTo>
+            <LinkTo @route="groups" class="iam-action-link"><FaIcon @icon="people-group" /><span>{{t "iam-ui.create-group"}}</span></LinkTo>
+            <LinkTo @route="roles" class="iam-action-link"><FaIcon @icon="user-tag" /><span>{{t "iam-ui.create-role"}}</span></LinkTo>
+            <LinkTo @route="policies" class="iam-action-link"><FaIcon @icon="file-shield" /><span>{{t "iam-ui.create-policy"}}</span></LinkTo>
         </div>
     </div>
 </div>

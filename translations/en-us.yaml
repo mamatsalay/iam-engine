@@ -240,3 +240,69 @@ iam:
         access-management: Access Management
     home:
         identity-access-management: Identity & Access Management
+
+iam-ui:
+    you-are-about-to-reset-the-password: You are about to reset the password for
+    please-enter-the-new-password-and-confirm: Please enter the new password and confirm it below. You have the option to send the new credentials to the user via email by selecting the checkbox.
+    new-password: New Password
+    confirm-new-password: Confirm New Password
+    send-password-credentials-to-user: Send password credentials to user
+    toggle-selected: Toggle Selected
+    access-coverage: Access Coverage
+    assignment-coverage-by-user: Assignment coverage by user
+    users-with-access-assignments: Users with access assignments
+    with-roles: With roles
+    with-groups: With groups
+    with-policies: With policies
+    direct-permissions: Direct permissions
+    no-assignments: No assignments
+    access-risk: Access Risk
+    privileged-exposure-requiring-review: Privileged exposure requiring review
+    admin-roles: Admin roles
+    wildcard-policies: Wildcard policies
+    direct-grants: Direct grants
+    no-privileged-access-risks-detected: No privileged access risks detected
+    group-coverage: Group Coverage
+    membership-distribution: Membership distribution
+    groups: Groups
+    memberships: Memberships
+    empty: Empty
+    identity-health: Identity Health
+    access-posture-snapshot: Access posture snapshot
+    active: Active
+    pending: Pending
+    unverified: Unverified
+    dormant: Dormant
+    mfa-coverage: MFA coverage
+    organization-2fa: Organization 2FA
+    dormant-threshold: Dormant threshold
+    active-users: Active Users
+    dormant-users: Dormant Users
+    inactive-users: Inactive Users
+    mfa-coverage-2: MFA Coverage
+    pending-invites: Pending Invites
+    policies: Policies
+    roles: Roles
+    verified-users: Verified Users
+    policy-surface: Policy Surface
+    policies-by-service: Policies by service
+    total: Total
+    org-managed: Org managed
+    no-policies-available: No policies available
+    privileged-access: Privileged Access
+    high-access-exposure: High access exposure
+    no-privileged-roles-detected: No privileged roles detected
+    iam-quick-actions: IAM Quick Actions
+    jump-into-common-access-workflows: Jump into common access workflows
+    invite-user: Invite user
+    create-group: Create group
+    create-role: Create role
+    create-policy: Create policy
+    recent-iam-activity: Recent IAM Activity
+    latest-identity-and-access-changes: Latest identity and access changes
+    no-recent-iam-activity: No recent IAM activity
+    user-lifecycle-trend: User Lifecycle Trend
+    created-pending-and-inactive-users: 'Created, pending, and inactive users'
+    users-by-type-created-over-time: Users by Type Created Over Time
+    new-identities-grouped-by-user-type: New identities grouped by user type
+    search-iam: Search IAM...

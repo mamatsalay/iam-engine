@@ -1,4 +1,4 @@
-<Widget::IamDashboardWidget @endpoint="activity" @title="Recent IAM Activity" @subtitle="Latest identity and access changes" @icon="clock-rotate-left" as |data|>
+<Widget::IamDashboardWidget @endpoint="activity" @title={{t "iam-ui.recent-iam-activity"}} @subtitle={{t "iam-ui.latest-identity-and-access-changes"}} @icon="clock-rotate-left" as |data|>
     <div class="iam-scroll-list">
         {{#each data.items as |activity|}}
             <div class="iam-list-row">
@@ -9,7 +9,7 @@
                 <span class="iam-list-subtitle">{{n-a activity.created_at}}</span>
             </div>
         {{else}}
-            <div class="iam-widget-empty">No recent IAM activity</div>
+            <div class="iam-widget-empty">{{t "iam-ui.no-recent-iam-activity"}}</div>
         {{/each}}
     </div>
 </Widget::IamDashboardWidget>
