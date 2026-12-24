@@ -1,5 +1,5 @@
 iam:
-  extension-name: IAM
+  extension-name: Доступ
   common:
     address: Адрес
     bulk-action: Массовое действие
@@ -43,8 +43,7 @@ iam:
         group-name: Название группы
         group-description: Описание группы
         select-users-add-group: Выберите пользователей для добавления в группу
-        search-select-users-add-group: Поиск и выбор пользователей для добавления
-          в эту группу.
+        search-select-users-add-group: Поиск и выбор пользователей для добавления в эту группу.
         select-user-add-group: Выберите пользователя для добавления в группу
         no-user-add-group: Пользователи не добавлены в группу
       policy-form:
@@ -57,17 +56,19 @@ iam:
         view-permissions: 'Политика: {policyName} Разрешения'
       view-role-permissions:
         view-permissions: 'Роль: {roleName} Разрешения'
+        via-policies: У этой роли нет собственных прав, она даёт права из этих политик.
+        none: У этой роли нет прав.
       view-user-permissions:
         view-permissions: 'Пользователь: {userName} Разрешения'
       change-user-email:
-        title: Change User Email
-        heading: Change email for {userName}
-        prompt: Enter the new email address. The user must verify the new address before it becomes their login email.
-        current-email: Current Email
-        new-email: New Email
-        send-verification: Send Verification
-        email-required: A new email address is required.
-        verification-sent: Email change verification sent. The user must confirm the new address before their login email changes.
+        title: Смена почты пользователя
+        heading: 'Смена почты: {userName}'
+        prompt: Введите новый адрес почты. Он станет адресом для входа после того, как пользователь его подтвердит.
+        current-email: Текущая почта
+        new-email: Новая почта
+        send-verification: Отправить подтверждение
+        email-required: Укажите новый адрес почты.
+        verification-sent: Письмо для подтверждения отправлено. Почта для входа изменится, когда пользователь подтвердит новый адрес.
       role-form:
         role-name: Название роли
         enter-name-for-this-role: Введите название для этой роли
@@ -95,9 +96,7 @@ iam:
       edit-group-title: Редактировать группу
       group-actions: Действия с группой
       changes-group-save: Изменения в группе сохранены.
-      data-assosciated-this-group-deleted: Вы уверены, что хотите удалить эту группу?
-        Все данные, связанные с этой группой, также будут удалены. Это действие нельзя
-        отменить.
+      data-assosciated-this-group-deleted: Вы уверены, что хотите удалить эту группу? Все данные, связанные с этой группой, также будут удалены. Это действие нельзя отменить.
   policies:
     index:
       title: Политики
@@ -112,9 +111,7 @@ iam:
       policy-actions: Действия с политикой
       changes-policy-saved-success: Изменения в политике сохранены.
       unable-delete-policy-warning: Невозможно удалить политику типа {policyType}.
-      data-assosciated-this-policy-deleted: Вы уверены, что хотите удалить эту политику?
-        Все данные, связанные с этой политикой, также будут удалены. Это действие
-        нельзя отменить.
+      data-assosciated-this-policy-deleted: Вы уверены, что хотите удалить эту политику? Все данные, связанные с этой политикой, также будут удалены. Это действие нельзя отменить.
       policy-deleted: Политика {policyName} удалена.
   roles:
     index:
@@ -127,12 +124,43 @@ iam:
       edit-role-title: Редактировать роль
       role-actions: Действия с ролью
       changes-role-saved: Изменения в роли сохранены.
-      data-assosciated-this-role-deleted: Вы уверены, что хотите удалить эту роль?
-        Все данные, связанные с этой ролью, также будут удалены. Это действие нельзя
-        отменить.
+      data-assosciated-this-role-deleted: Вы уверены, что хотите удалить эту роль? Все данные, связанные с этой ролью, также будут удалены. Это действие нельзя отменить.
       role-deleted: Роль {roleName} удалена.
       unable-changes-role-warning: Невозможно внести изменения в роль типа {roleType}.
       unable-delete-role-warning: Невозможно удалить роль типа {roleType}.
+    details:
+      back: К списку ролей
+      find: Найти право
+      show: Показать
+      all: Все
+      granted: Выдано
+      permissions: Права
+      resource: Раздел
+      columns:
+        view: Просмотр
+        create: Создание
+        update: Изменение
+        delete: Удаление
+        export: Экспорт
+        other: Другое
+      loading: Загружаем права…
+      none: Подходящих прав нет.
+      read-only: Этой ролью управляет Fleetbase. Её права можно посмотреть, но нельзя изменить.
+      module-count: 'Разделов: {granted} из {total}'
+      inherited: Выдано подключённой политикой
+      changes: '{count, plural, one {# изменение} few {# изменения} many {# изменений} other {# изменения}}'
+      and-more: '{list} и ещё {count}'
+      unsaved: 'Не сохранено: {count}'
+      discard: Отменить изменения
+      save: Сохранить изменения
+      policies: Подключённые политики
+      edit: Изменить роль
+      no-policies: Политики не подключены.
+      policy-count: '{count, plural, one {# право} few {# права} many {# прав} other {# права}}'
+      legend:
+        granted: Выдано этой ролью
+        inherited: Из политики
+        partial: Часть действий
   users:
     index:
       delete-user-title: Удалить пользователя {userName}
@@ -141,11 +169,26 @@ iam:
       deactivate-user-success-message: Пользователь {userName} деактивирован.
       re-activate-user-title: Повторно активировать аккаунт пользователя {userName}
       re-activate-user-success-message: Пользователь {userName} активирован.
-      verify-user-title: Ручная проверка аккаунта пользователя {userName}
-      verify-user-manually-prompt: Нажав подтвердить, вы вручную подтвердите адрес
-        электронной почты пользователя. Вы уверены, что хотите обойти проверку для
-        этого пользователя?
       user-verified-success-message: Пользователь {userName} подтверждён.
+      mark-verified-title: 'Отметить подтверждённым: {channel}, {userName}'
+      mark-verified-prompt: 'Будет отмечено как подтверждённое без участия пользователя: {channel}. Продолжить?'
+      send-verification-title: 'Отправить подтверждение: {channel}'
+      send-verification-prompt: '{userName} получит на {destination} ссылку для подтверждения. Она действует 48 часов.'
+      send-verification: Отправить подтверждение
+      verification-sent: Ссылка для подтверждения отправлена на {destination}.
+      channel-email: адрес почты
+      channel-phone: номер телефона
+      send-email-verification: Отправить подтверждение почты...
+      send-phone-verification: Отправить подтверждение телефона...
+      mark-email-verified: Отметить почту подтверждённой...
+      mark-phone-verified: Отметить телефон подтверждённым...
+      email-verified: Почта подтверждена
+      phone-verified: Телефон подтверждён
+      verified: Подтверждено
+      unverified: Не подтверждено
+      timezone: Часовой пояс
+      date-of-birth: Дата рождения
+      ip-address: IP-адрес
       delete-users: Удалить пользователей
       last-login: Последний вход
       created-at: Создан
@@ -157,30 +200,37 @@ iam:
       deactivate-user: Деактивировать пользователя...
       activate-user: Активировать пользователя...
       delete-user: Удалить пользователя...
-      verify-user: Подтвердить пользователя...
       change-user-password: Изменить пароль пользователя...
-      change-user-email: Change user email...
+      change-user-email: Сменить почту пользователя...
       new-user: Новый пользователь
-      user-invited-join-your-organization-success: Пользователь был приглашён присоединиться
-        к вашей организации.
+      user-invited-join-your-organization-success: Пользователь был приглашён присоединиться к вашей организации.
       edit-user-title: Редактировать пользователя
+      new-user-created: Пользователь добавлен в организацию.
       user-changes-saved-success: Изменения пользователя сохранены.
       error-you-cant-delete-yourself: Вы не можете удалить самого себя
-      data-assosciated-user-delete: Вы уверены, что хотите удалить этого пользователя?
-        Все данные, связанные с этим пользователем, также будут удалены. Это действие
-        нельзя отменить.
-      access-account-or-resources-unless-re-activated: Вы уверены, что хотите деактивировать
-        этого пользователя? Этот пользователь больше не сможет получить доступ к своему
-        аккаунту или ресурсам, если не будет повторно активирован.
-      this-user-will-regain-access-to-your-organization: Вы уверены, что хотите повторно
-        активировать этого пользователя? Этот пользователь снова получит доступ к
-        вашей организации.
-      resend-invitation-to-join-organization: Отправить приглашение присоединиться
-        к организации повторно
-      confirming-fleetbase-will-re-send-invitation-for-user-to-join-your-organization: Подтверждая,
-        вы даёте согласие, что Fleetbase повторно отправит приглашение этому пользователю
-        присоединиться к вашей организации.
+      data-assosciated-user-delete: Вы уверены, что хотите удалить этого пользователя? Все данные, связанные с этим пользователем, также будут удалены. Это действие нельзя отменить.
+      access-account-or-resources-unless-re-activated: Вы уверены, что хотите деактивировать этого пользователя? Этот пользователь больше не сможет получить доступ к своему аккаунту или ресурсам, если не будет повторно активирован.
+      this-user-will-regain-access-to-your-organization: Вы уверены, что хотите повторно активировать этого пользователя? Этот пользователь снова получит доступ к вашей организации.
+      resend-invitation-to-join-organization: Отправить приглашение присоединиться к организации повторно
+      confirming-fleetbase-will-re-send-invitation-for-user-to-join-your-organization: Подтверждая, вы даёте согласие, что Fleetbase повторно отправит приглашение этому пользователю присоединиться к вашей организации.
       invitation-resent: Приглашение отправлено повторно.
+      invite-user: Пригласить пользователя
+      verify-user-title: Ручная проверка аккаунта пользователя {userName}
+      verify-user-manually-prompt: Нажав подтвердить, вы вручную подтвердите адрес электронной почты пользователя. Вы уверены, что хотите обойти проверку для этого пользователя?
+      verify-user: Подтвердить пользователя...
+    invite:
+      title: Пригласить пользователя
+      description: Введите почту человека, которого хотите пригласить. Если у него уже есть аккаунт Fleetbase, он получит приглашение в вашу организацию. Если нет, будет создан аккаунт, а пароль он задаст, когда примет приглашение.
+      email-placeholder: colleague@example.com
+      name-placeholder: Имя и фамилия (для новых пользователей)
+      name-help: Нужно, только если у человека ещё нет аккаунта Fleetbase.
+      send-invitation: Отправить приглашение
+      email-required: Введите адрес почты.
+      invitation-sent-existing: Приглашение отправлено. Пользователь получит письмо, чтобы присоединиться к организации.
+      invitation-sent-new: Приглашение отправлено. Аккаунт создан, пользователю предложат задать пароль.
+    role-required: Выберите роль для этого пользователя.
+    notifications:
+      promoted-existing-account: Существующий аккаунт ({type}) для {name} переведён в сотрудники.
   application:
     access-management: Управление доступом
   home:
